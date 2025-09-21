@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Preload critical assets -->
+    <link rel="preload" href="/neon-nights-at-litlinkx-club.png" as="image" type="image/png">
+    <link rel="preload" href="/litband prototype.png" as="image" type="image/png">
+    <link rel="preload" href="/images/llx-section-bg.png" as="image" type="image/png">
+    
+    <!-- Preconnect to potential external resources -->
+    <link rel="dns-prefetch" href="//fonts.googleapis.com">
+    <link rel="preconnect" href="//fonts.gstatic.com" crossorigin>
+    
+    <!-- Critical CSS inlined to prevent render blocking -->
+    <style>
+      /* Critical above-the-fold styles */
+      body { 
+        margin: 0; 
+        background: linear-gradient(135deg, #0f0f1f 0%, #0a052b 60%, #000 100%);
+        color: #ffffff;
+        font-family: system-ui, -apple-system, sans-serif;
+      }
+      #root { min-height: 100vh; }
+      .loading-skeleton { 
+        background: linear-gradient(90deg, #1a1a2e 25%, #2a2a3e 50%, #1a1a2e 75%);
+        background-size: 200% 100%;
+        animation: loading-shimmer 1.5s infinite;
+      }
+      @keyframes loading-shimmer {
+        0% { background-position: -200% 0; }
+        100% { background-position: 200% 0; }
+      }
+    </style>
+    
+    <title>LitLinkX - Nightlife Reinvented</title>
+    <meta name="description" content="Discover the hottest events. Link up in real-time. Earn rewards while you vibe. Join the nightlife revolution with LitLinkX." />
+    <meta property="og:title" content="LitLinkX - Nightlife Reinvented" />
+    <meta property="og:description" content="AI-powered nightlife discovery, NFC technology, and real-time social networking. The future of how people connect and party." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#1e293b" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script src="https://helloskip.com/agent.js" data-agent-id="6msUC77axLfQvZdW7S7V"></script>
+  </body>
+</html>
