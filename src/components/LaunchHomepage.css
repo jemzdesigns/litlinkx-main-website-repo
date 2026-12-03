@@ -244,7 +244,7 @@
 }
 .launch-feature-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: clamp(10px, 2vw, 24px);
 }
 .launch-feature {
@@ -304,6 +304,12 @@
   right: 11px;
   bottom: 13px;
 }
+@media (max-width: 1050px) {
+  .launch-feature-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 740px) {
   .launch-width {
     width: calc(100% - 36px);

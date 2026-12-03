@@ -1,4 +1,4 @@
-import { ArrowDownRight, ArrowRight, CalendarDays, Compass, MapPin, ScanLine, Sparkles } from 'lucide-react';
+import { ArrowDownRight, ArrowRight, CalendarDays, Compass, MapPin, ScanLine, Sparkles, Users } from 'lucide-react';
 import './LaunchHomepage.css';
 
 const guestSignupUrl = 'https://llx-signup.vercel.app/app_workflow1';
@@ -7,6 +7,13 @@ const features = [
   { title: 'Discover', detail: 'Find your next night out.', href: '#heatmap-section', icon: Compass, image: 'discover.webp' },
   { title: 'Check In', detail: 'Scan in when you arrive.', href: '#qr-section', icon: ScanLine, image: 'check-in.webp' },
   { title: 'Earn LitPoints', detail: 'Get rewarded for going out.', href: '#litpoints-section', icon: Sparkles, image: 'litpoints.webp' },
+  {
+    title: 'Become an Ambassador',
+    detail: 'Bring your crew. Help shape NYC nightlife.',
+    href: '#ambassador-section',
+    icon: Users,
+    image: 'ambassador.webp',
+  },
 ];
 
 function AppPreview() {
