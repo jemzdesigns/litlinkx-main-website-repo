@@ -91,7 +91,7 @@
 .llx-step img { aspect-ratio: 16 / 9; }
 .llx-photo { overflow: hidden; }
 .llx-photo img { aspect-ratio: 16 / 10; }
-.llx-step-content, .llx-roadmap-card { padding: clamp(18px, 2.6vw, 30px); }
+.llx-step-content { padding: clamp(18px, 2.6vw, 30px); }
 .llx-card h3 {
   margin-top: 10px;
   font-size: clamp(1.2rem, 2.15vw, 1.8rem);
@@ -247,4 +247,38 @@
   .llx-ambassador-split .llx-form { order: 2; }
   .llx-footer-top nav { gap: 6px 16px; }
   .llx-footer-top nav a { display: inline-flex; align-items: center; min-height: 44px; }
+}
+
+.llx-roadmap-card img { aspect-ratio: 2.3 / 1; }
+.llx-panel-intro { display: grid; gap: clamp(18px, 2.8vw, 30px); }
+.llx-photo-compact img { aspect-ratio: 2.15 / 1; }
+.llx-waitlist {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  min-height: min(79vw, 420px);
+  padding: clamp(22px, 6vw, 78px);
+  border: 1px solid var(--llx-line);
+  border-radius: 22px;
+  background: #160d21;
+}
+.llx-waitlist img, .llx-waitlist::before {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.llx-waitlist img { z-index: -2; object-fit: cover; object-position: center 38%; }
+.llx-waitlist::before {
+  content: "";
+  z-index: -1;
+  background: linear-gradient(90deg, #100719 3%, #100719d9 41%, #10071955 100%);
+}
+.llx-waitlist h2 { max-width: 16ch; }
+.llx-waitlist .llx-section-heading p:not(.llx-eyebrow) { color: #f2e9fb; }
+@media (max-width: 740px) {
+  .llx-waitlist { min-height: 345px; }
+  .llx-waitlist::before { background: linear-gradient(90deg, #100719f5, #1007198e); }
 }

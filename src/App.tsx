@@ -2,7 +2,7 @@ import ErrorBoundary from './components/ErrorBoundary';
 import { ConnectionStatus } from './components/ErrorMessage';
 import { useOffline } from './hooks/useOffline';
 import LaunchHomepage from './components/LaunchHomepage';
-import { GuestExperience, Roadmap, SiteFooter, useSectionReveals } from './components/SiteContent';
+import { GuestExperience, GuestWaitlist, Roadmap, SiteFooter, useSectionReveals } from './components/SiteContent';
 import AmbassadorSection from './components/AmbassadorSection';
 import ContactSection from './components/ContactSection';
 import InvestorSection from './components/InvestorSection';
@@ -28,6 +28,7 @@ function App() {
           <Roadmap />
           <InvestorSection />
           <ContactSection />
+          <GuestWaitlist />
         </main>
         <SiteFooter />
       </div>

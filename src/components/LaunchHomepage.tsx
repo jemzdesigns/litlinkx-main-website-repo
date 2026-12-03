@@ -4,12 +4,12 @@ import './LaunchHomepage.css';
 export const guestSignupUrl = 'https://llx-signup.vercel.app/app_workflow1';
 
 const features = [
-  { title: 'Discover', detail: 'Find your next night out.', href: '#heatmap-section', icon: Compass, image: 'discover.webp' },
-  { title: 'Check In', detail: 'Scan in when you arrive.', href: '#qr-section', icon: ScanLine, image: 'check-in.webp' },
-  { title: 'Earn LitPoints', detail: 'Get rewarded for going out.', href: '#litpoints-section', icon: Sparkles, image: 'litpoints.webp' },
+  { title: 'Discover', detail: 'Find your next night out.', href: '#heatmap-section', icon: Compass, image: 'card-discover.webp' },
+  { title: 'Check In', detail: 'Scan in when you arrive.', href: '#qr-section', icon: ScanLine, image: 'card-checkin.webp' },
+  { title: 'Earn LitPoints', detail: 'Good nights should pay off.', href: '#litpoints-section', icon: Sparkles, image: 'card-litpoints.webp' },
   {
     title: 'Become an Ambassador',
-    detail: 'Bring your crew. Help shape NYC nightlife.',
+    detail: 'You bring the people. We’ll bring the link.',
     href: '#ambassador-section',
     icon: Users,
     image: 'ambassador.webp',
@@ -52,8 +52,9 @@ export default function LaunchHomepage() {
       <header className="launch-header launch-width">
         <a className="launch-brand" href="#hero" aria-label="LitLinkX home">LitLink<span>X</span></a>
         <nav className="launch-nav" aria-label="Primary navigation">
-          <a href="#guest-experience">For Guests</a>
+          <a href="#guests">For Guests</a>
           <a href="#venue-section">For Venues</a>
+          <a href="#ambassador-section">Ambassadors</a>
         </nav>
       </header>
 
@@ -62,7 +63,7 @@ export default function LaunchHomepage() {
           <h1 id="hero-heading">Get Lit.<br />Stay Linked.</h1>
           <p>Find your next night out in NYC.</p>
           <div className="launch-actions">
-            <a className="launch-button launch-button-primary" href={guestSignupUrl}>
+            <a className="launch-button launch-button-primary" href="#nyc-waitlist">
               Join the NYC waitlist <ArrowRight size={17} aria-hidden="true" />
             </a>
             <a className="launch-button launch-button-outline" href="#venue-section">Explore the venue pilot</a>

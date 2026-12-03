@@ -100,11 +100,16 @@ export default function ContactSection() {
   return (
     <section className="llx-section llx-section-glow" id="contact-section" aria-labelledby="contact-section-heading">
       <div className="launch-width llx-split llx-form-split">
-        <div className="llx-section-heading" data-reveal>
-          <p className="llx-eyebrow">Contact</p>
-          <h2 id="contact-section-heading">Let’s link.</h2>
-          <p>Questions about LitLinkX, events, or working together? Send us a note.</p>
-          <a className="llx-text-link" href="mailto:admin@litlinkxhub.com">admin@litlinkxhub.com</a>
+        <div className="llx-panel-intro">
+          <div className="llx-section-heading" data-reveal>
+            <p className="llx-eyebrow">Contact</p>
+            <h2 id="contact-section-heading">Let’s link.</h2>
+            <p>Questions about LitLinkX, events, or working together? Send us a note.</p>
+            <a className="llx-text-link" href="mailto:admin@litlinkxhub.com">admin@litlinkxhub.com</a>
+          </div>
+          <figure className="llx-photo llx-photo-compact" data-reveal>
+            <img src="/launch/contact.webp" width="760" height="475" alt="Violet light from a music venue spilling onto a New York City street at night" loading="lazy" decoding="async" />
+          </figure>
         </div>
         <form id="contact-form" className="llx-card llx-form" onSubmit={handleSubmit} data-reveal>
           <h3>Send a message</h3>

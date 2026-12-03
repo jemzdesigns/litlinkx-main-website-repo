@@ -104,10 +104,15 @@ export default function InvestorSection() {
   return (
     <section className="llx-section" id="investor-section" aria-labelledby="investor-section-heading">
       <div className="launch-width llx-split llx-form-split">
-        <div className="llx-section-heading" data-reveal>
-          <p className="llx-eyebrow">For investors</p>
-          <h2 id="investor-section-heading">Let’s talk about the business behind the night.</h2>
-          <p>Connect with the LitLinkX team to discuss the product, the NYC venue pilot, and the company’s plans.</p>
+        <div className="llx-panel-intro">
+          <div className="llx-section-heading" data-reveal>
+            <p className="llx-eyebrow">For investors</p>
+            <h2 id="investor-section-heading">Let’s talk about the business behind the night.</h2>
+            <p>Connect with the LitLinkX team to discuss the product, the NYC venue pilot, and the company’s plans.</p>
+          </div>
+          <figure className="llx-photo llx-photo-compact" data-reveal>
+            <img src="/launch/investors.webp" width="760" height="475" alt="Two people overlooking a violet-lit NYC venue from its mezzanine" loading="lazy" decoding="async" />
+          </figure>
         </div>
         <form id="investor-inquiry-form" className="llx-card llx-form" onSubmit={handleSubmit} data-reveal>
           <h3>Investor inquiry</h3>

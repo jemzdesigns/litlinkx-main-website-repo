@@ -146,12 +146,12 @@ export default function AmbassadorSection() {
     <section className="llx-section" id="ambassador-section" aria-labelledby="ambassador-section-heading">
       <div className="launch-width llx-split llx-ambassador-split">
         <figure className="llx-photo" data-reveal>
-          <img src="/launch/ambassador.webp" width="600" height="375" alt="A nightlife ambassador welcoming guests at a club entrance" loading="lazy" decoding="async" />
+          <img src="/launch/ambassador-section.webp" width="880" height="550" alt="A nightlife creator with a camera talking with a DJ and venue host" loading="lazy" decoding="async" />
         </figure>
         <div className="llx-section-heading" data-reveal>
           <p className="llx-eyebrow">For ambassadors</p>
           <h2 id="ambassador-section-heading">Bring your crew. Shape the night.</h2>
-          <p>We’re looking for NYC DJs, creators, and nightlife connectors who want to help shape how LitLinkX shows up in their communities.</p>
+          <p>DJs, creators, and the person who always knows where everybody’s going next: this is for you. Help shape how LitLinkX shows up in NYC.</p>
           <button className="launch-button launch-button-primary" type="button"
             aria-expanded={showApplication} aria-controls="ambassador-application"
             onClick={() => setShowApplication((open) => !open)}>
