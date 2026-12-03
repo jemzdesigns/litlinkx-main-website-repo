@@ -294,6 +294,9 @@ const VenueSection = () => {
             <p className="section-subtitle">
               Transform your venue into a data-driven powerhouse. Join the LitLinkX network and revolutionize how you connect with customers, optimize operations, and maximize revenue.
             </p>
+            <a href="#venue-pilot-form" className="inline-flex mt-6 rounded-xl border border-purple-300 bg-purple-800 px-5 py-3 font-bold text-white hover:bg-purple-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-purple-200">
+              Apply for the venue pilot
+            </a>
           </div>
         </div>
 
@@ -657,7 +660,7 @@ const VenueSection = () => {
                 <p className="text-lg text-cyber-light">Ready to revolutionize your venue? Get started today and become part of the future of nightlife.</p>
               </div>
               
-              <form onSubmit={handleSubmit} className="space-y-6">
+              <form id="venue-pilot-form" onSubmit={handleSubmit} className="space-y-6 scroll-mt-8">
                 <div>
                   <label htmlFor="venue-name" className="block text-sm font-medium text-gray-300 mb-2">
                     What's Your Venue Called? *

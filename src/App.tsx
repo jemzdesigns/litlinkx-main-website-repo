@@ -1,9 +1,7 @@
-import React from 'react';
 import ErrorBoundary from './components/ErrorBoundary';
 import { ConnectionStatus } from './components/ErrorMessage';
 import { useOffline } from './hooks/useOffline';
-import Navigation from './components/Navigation';
-import Hero from './components/Hero';
+import LaunchHomepage from './components/LaunchHomepage';
 import QRSection from './components/QRSection';
 import LitPointsSection from './components/LitPointsSection';
 import NFCSection from './components/NFCSection';
@@ -11,9 +9,7 @@ import AISection from './components/AISection';
 import HeatmapSection from './components/HeatmapSection';
 import SubscriptionSection from './components/SubscriptionSection';
 import AmbassadorSection from './components/AmbassadorSection';
-import WaitlistSection from './components/WaitlistSection';
 import ContactSection from './components/ContactSection';
-import FAQSection from './components/FAQSection';
 import InvestorSection from './components/InvestorSection';
 import VenueSection from './components/VenueSection';
 import Footer from './components/Footer';
@@ -21,7 +17,7 @@ import BackToTopButton from './components/BackToTopButton';
 import SkipAgentCustomizer from './components/SkipAgentCustomizer';
 
 function App() {
-  const { isOnline, isOffline, wasOffline } = useOffline();
+  const { isOnline, wasOffline } = useOffline();
 
   return (
     <ErrorBoundary showErrorDetails={import.meta.env.DEV}>
@@ -41,18 +37,14 @@ function App() {
           Skip to main content
         </a>
         
-        {/* Primary Navigation Banner */}
-        <header role="banner" aria-label="Site header and primary navigation">
-          <Navigation />
-        </header>
-        
-        {/* Hero Section */}
-        <section role="region" aria-labelledby="hero-heading" id="hero">
-          <Hero />
-        </section>
-        
+        <LaunchHomepage />
+
         {/* Main Content Area */}
         <main role="main" id="main-content" aria-label="Main content">
+          <section role="region" aria-labelledby="venue-section-heading">
+            <VenueSection />
+          </section>
+
           {/* Feature Sections */}
           <div className="void-transition" aria-hidden="true"></div>
           <section role="region" aria-labelledby="qr-heading">
@@ -90,11 +82,6 @@ function App() {
           </section>
           
           <div className="void-transition" aria-hidden="true"></div>
-          <section role="region" aria-labelledby="waitlist-heading">
-            <WaitlistSection />
-          </section>
-          
-          <div className="void-transition" aria-hidden="true"></div>
           <section role="region" aria-labelledby="contact-heading">
             <ContactSection />
           </section>
@@ -107,10 +94,6 @@ function App() {
           <InvestorSection />
         </aside>
         
-        <div className="void-transition" aria-hidden="true"></div>
-        <section role="region" aria-labelledby="venue-heading">
-          <VenueSection />
-        </section>
         
         {/* Site Footer */}
         <footer role="contentinfo" aria-label="Site footer with contact and legal information">
