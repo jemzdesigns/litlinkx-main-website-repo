@@ -1,7 +1,7 @@
 import { ArrowDownRight, ArrowRight, CalendarDays, Compass, MapPin, ScanLine, Sparkles, Users } from 'lucide-react';
 import './LaunchHomepage.css';
 
-const guestSignupUrl = 'https://llx-signup.vercel.app/app_workflow1';
+export const guestSignupUrl = 'https://llx-signup.vercel.app/app_workflow1';
 
 const features = [
   { title: 'Discover', detail: 'Find your next night out.', href: '#heatmap-section', icon: Compass, image: 'discover.webp' },
@@ -75,7 +75,7 @@ export default function LaunchHomepage() {
         <h2 id="guest-experience-heading">From the first plan to the last scan</h2>
         <div className="launch-feature-grid">
           {features.map(({ title, detail, href, icon: Icon, image }) => (
-            <a className="launch-feature" key={title} href={href}>
+            <a className="launch-feature" key={title} href={href} data-reveal>
               <img src={`/launch/${image}`} alt="" width="400" height="250" decoding="async" />
               <div className="launch-feature-copy">
                 <Icon size={19} aria-hidden="true" />
